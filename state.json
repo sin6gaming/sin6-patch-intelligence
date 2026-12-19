@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "initialized": true,
+  "seen_ids": [
+    "https://store.steampowered.com/news/app/1203620/view/687524796634759180",
+    "https://store.steampowered.com/news/app/1203620/view/687524885344290761",
+    "https://store.steampowered.com/news/app/1203620/view/694277000588690058",
+    "https://store.steampowered.com/news/app/1203620/view/694278903563290222",
+    "https://store.steampowered.com/news/app/1203620/view/694278903563291534",
+    "https://store.steampowered.com/news/app/1203620/view/694279538276827673",
+    "https://store.steampowered.com/news/app/1623730/view/674013973523203753",
+    "https://store.steampowered.com/news/app/1808500/view/677389277779199622",
+    "https://store.steampowered.com/news/app/1808500/view/685268529568553910",
+    "https://store.steampowered.com/news/app/1808500/view/719046905302089863",
+    "https://store.steampowered.com/news/app/1808500/view/719049336226319887",
+    "https://store.steampowered.com/news/app/1938090/view/717923436320522602",
+    "https://store.steampowered.com/news/app/1938090/view/717923436320522893",
+    "https://store.steampowered.com/news/app/4126040/view/649244263790413187",
+    "https://store.steampowered.com/news/app/4126040/view/686396970470735930",
+    "https://store.steampowered.com/news/app/4126040/view/764086692771528817"
+  ],
+  "seen_fingerprints": [
+    "0ae10c745fe3c9ef1c0446c017edef157a0d704a813a11c8be1ac6c722a00f3a",
+    "13a17987e6939d66326317739dade5745a6f7113e3b1ba67880530a9a421f572",
+    "27dd3fa04574ba539a950086c68bacce3021b2be3e0fbeb892a53e238143845e",
+    "28dd1fd863f0e82f6d6c1f6b417af199e41fe468afaac58f7afd7989a24bcb12",
+    "405b989cd401a5c51bd452b6580e8f49e890556f8fbc14e0bd049e449d476d6c",
+    "4bb1eab426cfa7406fd39510c612f9db8315b2572a77f40c3e31e44678bac743",
+    "5b185649a6a3b7e45acd57b0800eb869349adfae9b274c7576e6dd8f5ff5fc79",
+    "64c38b337ba963d1accc6cc63bb6e39a0c3a7ae86ab6167caa000ae6ae4e8267",
+    "6ce787e67bc5866675c8f409b349bf15dfd32b54a44b310da2f6d643f719d908",
+    "756ab478539f621ab46f6d27f1638ef563793b2284213ca274bfc9fd68d5a3d1",
+    "8ed40b31de3f243eca3eef4d1996b5f356db508f3109fab1642ab590bedda317",
+    "90d40b4955c764ec6f38759c01616dde9e16f4ac99717cc7744f22bf1bbc3164",
+    "9624ae613e44323878dab9a461dfd0dd4a0a30c4efe038bd4c28951398492d40",
+    "d21cca0ffe7c9ec02961f7206d8a7698f47c76bd49d6fe96792ee15b5312b21a",
+    "df06abb0224773e7d4645f262a41403db9de3d61f487286efea196b731c35625",
+    "e13b19eb1a11f94cb4b0996533740c582ea8dff77178657a009f48d54f7e3e81"
+  ],
+  "items": [
+    {
+      "app": 4126040,
+      "title": "Patch Notes-v1.2.4192295",
+      "link": "https://store.steampowered.com/news/app/4126040/view/764086692771528817",
+      "id": "https://store.steampowered.com/news/app/4126040/view/764086692771528817",
+      "date": "Thu, 17 Dec 2026 09:50:50 GMT",
+      "fingerprint": "27dd3fa04574ba539a950086c68bacce3021b2be3e0fbeb892a53e238143845e",
+      "kind": "Patch / hotfix"
+    },
+    {
+      "app": 1203620,
+      "title": "Changelog for Hotfix #9: v1.0.2.5",
+      "link": "https://store.steampowered.com/news/app/1203620/view/687524885344290761",
+      "id": "https://store.steampowered.com/news/app/1203620/view/687524885344290761",
+      "date": "Tue, 15 Dec 2026 14:24:02 GMT",
+      "fingerprint": "6ce787e67bc5866675c8f409b349bf15dfd32b54a44b310da2f6d643f719d908",
+      "kind": "Patch / hotfix"
+    },
+    {
+      "app": 1623730,
+      "title": "Palworld: Side by Side Is Out Now",
+      "link": "https://store.steampowered.com/news/app/1623730/view/674013973523203753",
+      "id": "https://store.steampowered.com/news/app/1623730/view/674013973523203753",
+      "date": "Tue, 15 Dec 2026 03:04:24 GMT",
+      "fingerprint": "64c38b337ba963d1accc6cc63bb6e39a0c3a7ae86ab6167caa000ae6ae4e8267",
+      "kind": "Versioned game update"
+    },
+    {
+      "app": 1808500,
+      "title": "Live Update 2.9.0",
+      "link": "https://store.steampowered.com/news/app/1808500/view/719049336226319887",
+      "id": "https://store.steampowered.com/news/app/1808500/view/719049336226319887",
+      "date": "Tue, 08 Dec 2026 10:01:52 GMT",
+      "fingerprint": "90d40b4955c764ec6f38759c01616dde9e16f4ac99717cc7744f22bf1bbc3164",
+      "kind": "Patch / hotfix"
+    },
+    {
+      "app": 1938090,
+      "title": "Call of Duty: Modern Warfare 4 Season 1 Reloaded Patch Notes",
+      "link": "https://store.steampowered.com/news/app/1938090/view/717923436320522893",
+      "id": "https://store.steampowered.com/news/app/1938090/view/717923436320522893",
+      "date": "Thu, 03 Dec 2026 15:14:53 GMT",
+      "fingerprint": "5b185649a6a3b7e45acd57b0800eb869349adfae9b274c7576e6dd8f5ff5fc79",
+      "kind": "Patch / hotfix"
+    }
+  ]
+}
