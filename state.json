@@ -8,6 +8,7 @@
     "https://store.steampowered.com/news/app/1203620/view/694278903563290222",
     "https://store.steampowered.com/news/app/1203620/view/694278903563291534",
     "https://store.steampowered.com/news/app/1203620/view/694279538276827673",
+    "https://store.steampowered.com/news/app/1623730/view/385784326414927033",
     "https://store.steampowered.com/news/app/1623730/view/674013973523203753",
     "https://store.steampowered.com/news/app/1808500/view/677389277779199622",
     "https://store.steampowered.com/news/app/1808500/view/685268529568553910",
@@ -32,12 +33,22 @@
     "756ab478539f621ab46f6d27f1638ef563793b2284213ca274bfc9fd68d5a3d1",
     "8ed40b31de3f243eca3eef4d1996b5f356db508f3109fab1642ab590bedda317",
     "90d40b4955c764ec6f38759c01616dde9e16f4ac99717cc7744f22bf1bbc3164",
+    "91f6e6780370f1a08d16a806a7d0c510bb5f61aaaaa883952688016bcedc66fb",
     "9624ae613e44323878dab9a461dfd0dd4a0a30c4efe038bd4c28951398492d40",
     "d21cca0ffe7c9ec02961f7206d8a7698f47c76bd49d6fe96792ee15b5312b21a",
     "df06abb0224773e7d4645f262a41403db9de3d61f487286efea196b731c35625",
     "e13b19eb1a11f94cb4b0996533740c582ea8dff77178657a009f48d54f7e3e81"
   ],
   "items": [
+    {
+      "app": 1623730,
+      "title": "v1.1.1: Bug fixes",
+      "link": "https://store.steampowered.com/news/app/1623730/view/385784326414927033",
+      "id": "https://store.steampowered.com/news/app/1623730/view/385784326414927033",
+      "date": "Mon, 21 Dec 2026 06:05:45 GMT",
+      "fingerprint": "91f6e6780370f1a08d16a806a7d0c510bb5f61aaaaa883952688016bcedc66fb",
+      "kind": "Patch / hotfix"
+    },
     {
       "app": 4126040,
       "title": "Patch Notes-v1.2.4192295",
